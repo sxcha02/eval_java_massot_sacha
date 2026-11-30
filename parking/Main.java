@@ -38,7 +38,7 @@ public class Main {
                 parking.getRecette());
     }
 
-    void afficherBilan(Parking parking) {
+    static void afficherBilan(Parking parking) {
         int taux = parking.tauxOccupation();
         System.out.println("Places libres : " + parking.placesLibres() + "/"
                 + parking.getCapacite());
@@ -46,7 +46,8 @@ public class Main {
                 + " % (" + mention(taux) + ")");
     }
 
-    static String mention(int taux) {
+    static String mention(int taux) 
+    {
         if (taux == 100) {
             return "complet";
         } else if (taux >= 60) {
@@ -54,5 +55,6 @@ public class Main {
         } else if (taux < 60) {
             return "fluide";
         }
+        return "erreur";
     }
 }

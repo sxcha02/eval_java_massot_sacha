@@ -8,7 +8,7 @@ public class Ticket {
     private final int numero;
     private final String immatriculation;
     private final int minutes;
-    private final int montant;
+    private final double montant;
 
     public Ticket(String immatriculation, int minutes, double montant) {
         this.numero = prochainNumero;

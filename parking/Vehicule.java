@@ -28,7 +28,7 @@ public class Vehicule {
         if (minutes <= MINUTES_GRATUITES) {
             return 0;
         }
-        int heures = minutes / 60;              // toute heure commencée est due
+        double heures = Math.ceil(minutes / 60.0);              // toute heure commencée est due
         double prix;
         if (heures > 3) {
             prix = heures * tarifHoraire() * 0.9;       // réduction de 10 %
